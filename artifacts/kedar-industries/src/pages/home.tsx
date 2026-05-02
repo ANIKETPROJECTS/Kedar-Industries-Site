@@ -64,7 +64,7 @@ export default function Home() {
       <section className="relative bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 text-white py-36 overflow-hidden min-h-[90vh] flex items-center">
         <div className="absolute inset-0">
           <img src="/hero.png" alt="Industrial Manufacturing" className="w-full h-full object-cover opacity-25 mix-blend-luminosity" />
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-900/60 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/55 via-slate-900/30 to-transparent" />
         </div>
         <div className="absolute top-20 right-10 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
         <div className="absolute bottom-10 left-20 w-64 h-64 bg-[hsl(133,65%,29%)]/10 rounded-full blur-3xl" />
@@ -213,7 +213,7 @@ export default function Home() {
                 </div>
               </div>
               <motion.div variants={rotateIn} initial="hidden" whileInView="show" viewport={viewportOnce}
-                className="absolute -bottom-6 -left-6 bg-primary text-primary-foreground p-6 rounded-2xl shadow-xl z-20">
+                className="absolute -bottom-6 -right-6 bg-primary text-primary-foreground p-6 rounded-2xl shadow-xl z-20">
                 <p className="font-heading font-bold text-3xl">2019</p>
                 <p className="text-primary-foreground/80 text-sm font-medium">Year Founded</p>
               </motion.div>
