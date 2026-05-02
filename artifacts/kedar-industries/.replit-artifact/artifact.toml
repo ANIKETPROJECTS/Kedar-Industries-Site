@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Kedar Industries"
+version = "1.0.0"
+id = "artifacts/kedar-industries"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21384
+
+[services.development]
+run = "pnpm --filter @workspace/kedar-industries run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/kedar-industries", "run", "build" ]
+publicDir = "artifacts/kedar-industries/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21384"
+BASE_PATH = "/"

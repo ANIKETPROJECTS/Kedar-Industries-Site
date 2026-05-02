@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "Mi71G1KH6s5RHQiosBgEy"
+uri = "file://artifacts/kedar-industries/public/hero.png"
+type = "image"
+title = "Hero electrical panels"
+
+[[generated]]
+id = "8a_cdPdCRvhoJSAz1Vbo9"
+uri = "file://artifacts/kedar-industries/public/products/pcc.png"
+type = "image"
+title = "PCC Panel"
+
+[[generated]]
+id = "omPmibvgfOECd5fBrPvEx"
+uri = "file://artifacts/kedar-industries/public/products/mcc.png"
+type = "image"
+title = "MCC Panel"
+
+[[generated]]
+id = "voFhEHPXKldYzTii5eM9e"
+uri = "file://artifacts/kedar-industries/public/products/apfc.png"
+type = "image"
+title = "APFC Panel"
+
+[[generated]]
+id = "hGX9fKS_oqNfGh45vld16"
+uri = "file://artifacts/kedar-industries/public/products/phf.png"
+type = "image"
+title = "PHF Panel"
+
+[[generated]]
+id = "BXZkJT5lILn6UCwvjH_k4"
+uri = "file://artifacts/kedar-industries/public/products/mv-capacitor.png"
+type = "image"
+title = "MV Capacitor"
+
+[[generated]]
+id = "xW1uO8Oalu8RdKHLayYZQ"
+uri = "file://artifacts/kedar-industries/public/products/soldering-brazing.png"
+type = "image"
+title = "Soldering and Brazing"
