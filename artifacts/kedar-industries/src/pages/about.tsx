@@ -2,7 +2,7 @@ import { Layout } from "@/components/layout";
 import { CheckCircle2, Award, Zap, Users, Factory, Target, Calendar, MapPin, TrendingUp, Shield } from "lucide-react";
 import { motion } from "framer-motion";
 import {
-  fadeUp, fadeDown, fadeLeft, fadeRight, scaleIn, blurIn, flipUp, slideInLeft, slideInRight,
+  fadeUp, fadeDown, fadeLeft, fadeRight, scaleIn, blurIn, flipUp, slideInLeft, slideInRight, rotateIn,
   staggerContainer, staggerItem, staggerFast, staggerItemLeft, popIn, viewportOnce
 } from "@/lib/animations";
 
